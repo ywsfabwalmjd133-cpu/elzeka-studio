@@ -1,0 +1,5 @@
+# Python dependencies for Elzeka Studio v2
+librosa==0.11.0
+soundfile==0.14.0
+numpy>=1.26.0
+google-genai>=1.0.0

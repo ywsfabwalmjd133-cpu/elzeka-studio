@@ -1,0 +1,17 @@
+{
+  "name": "elzeka-studio-video",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "4-Layer Motion Graphics Video Engine for @elzeka-belmasry",
+  "scripts": {
+    "preview": "node scripts/build.mjs --preview 3.0 --png out/preview-3.0.png",
+    "build": "node scripts/build.mjs",
+    "tts": "node scripts/build.mjs --step tts",
+    "beats": "node scripts/build.mjs --step beats",
+    "verify": "node scripts/build.mjs --step verify"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

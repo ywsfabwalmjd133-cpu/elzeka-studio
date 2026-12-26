@@ -1,0 +1,83 @@
+{
+  "channel_name": "الذكاء بالمصري",
+  "handle": "@elzeka-belmasry",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_sec": [
+      45,
+      50
+    ],
+    "master_crf": 17,
+    "upload_crf": 22
+  },
+  "audio": {
+    "language": "ar-EG",
+    "tts_provider": "gemini-2.5-flash-preview-tts",
+    "voice_name": "Orus",
+    "env_api_key": "GEMINI_API_KEY",
+    "target_lufs": -14.0,
+    "background_music_allowed": false,
+    "allowed_audio": [
+      "voiceover",
+      "sfx",
+      "subtle_pulse"
+    ],
+    "notes": "edge-tts غير مستخدم بسبب مشاكل الشبكة؛ ممنوع الأغاني أو الموسيقى الخلفية."
+  },
+  "typography_and_rtl": {
+    "dir": "rtl",
+    "font_family": "Dubai",
+    "font_files": [
+      "assets/fonts/DUBAI-LIGHT.TTF",
+      "assets/fonts/DUBAI-REGULAR.TTF",
+      "assets/fonts/DUBAI-MEDIUM.TTF",
+      "assets/fonts/DUBAI-BOLD.TTF"
+    ],
+    "wrap_latin_in_span_ltr": true,
+    "gradient_text_shadow_rule": "لا تستخدم text-shadow على background-clip: text؛ استخدم filter: drop-shadow بدلاً منه."
+  },
+  "rendering_guardrails": {
+    "blender_version": "5.3.1",
+    "blender_engine": "BLENDER_EEVEE",
+    "blender_world": "Gradient World Shader (ممنوع الخلفية السوداء السادة حتى لا تسودّ المعادن)",
+    "blender_color_management": "AgX",
+    "blender_emission_strength": [
+      2.0,
+      2.4
+    ],
+    "postprocessing_version": "6.39.6",
+    "postprocessing_allowed": [
+      "Bloom",
+      "ChromaticAberration",
+      "Vignette"
+    ],
+    "postprocessing_forbidden": [
+      "NoiseEffect"
+    ],
+    "puppeteer_flags": [
+      "--use-gl=angle",
+      "--use-angle=d3d11"
+    ],
+    "pixelfx_layer_z_index": "أعلى من طبقة الكروت (#px-canvas)"
+  },
+  "signature_outro": {
+    "required_assets": [
+      "assets/channel/logo.jpg",
+      "assets/channel/banner.jpg",
+      "assets/channel/card1.jpg",
+      "assets/channel/card2.jpg",
+      "assets/channel/card3.jpg",
+      "assets/channel_data.js"
+    ],
+    "elements": [
+      "شعار القناة داخل حلقة دوارة",
+      "مؤشر ماوس يتحرك ويدوس زر الاشتراك فعلياً عبر getBoundingClientRect()",
+      "جرس إشعارات يهتز بعد الضغط",
+      "تأثير confetti + أيقونة لايك + تعليق",
+      "نافذة تعرض الفيديوهات الحقيقية للقناة (card1-card3)",
+      "علم مصر بصيغة SVG"
+    ]
+  }
+}

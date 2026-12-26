@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+.env.local
+
+# Rendered media & temp outputs (do not commit large MP4 binaries)
+video/out/
+studio/public/videos/*.mp4
+*.raw.wav
+*.tmp

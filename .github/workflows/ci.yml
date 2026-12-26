@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main, v2-motion-studio]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate JSON configs
+        run: |
+          python3 -m json.tool tools.json > /dev/null
+          python3 -m json.tool video/config/channel-profile.json > /dev/null
+          python3 -m json.tool video/package.json > /dev/null
+
+      - name: Check Python syntax
+        run: python3 -m py_compile video/scripts/*.py
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check Node script syntax
+        run: node --check video/scripts/build.mjs

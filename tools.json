@@ -1,0 +1,193 @@
+{
+  "version": "2.0.0",
+  "studio": "Elzeka Studio — Motion Graphics Stack v2",
+  "channel": {
+    "name": "الذكاء بالمصري",
+    "handle": "@elzeka-belmasry",
+    "default_resolution": "1080x1920",
+    "default_fps": 30
+  },
+  "layers": [
+    {
+      "id": "layer-1-style-templates",
+      "title_ar": "الطبقة 1: الهوية والستايل والقوالب الجاهزة",
+      "title_en": "Visual Identity, Styles & Ready-Made Templates"
+    },
+    {
+      "id": "layer-2-physics-lighting",
+      "title_ar": "الطبقة 2: الفيزياء والإضاءة السينمائية",
+      "title_en": "Physics & Cinematic Postprocessing"
+    },
+    {
+      "id": "layer-3-3d-isometric",
+      "title_ar": "الطبقة 3: محركات الـ 3D والعوالم الأيزومترية",
+      "title_en": "3D Engines & Isometric Worlds"
+    },
+    {
+      "id": "layer-4-audio-camera",
+      "title_ar": "الطبقة 4: مزامنة الإيقاع وإخراج الكاميرا",
+      "title_en": "Beat Sync & Camera Direction"
+    },
+    {
+      "id": "bonus-templates",
+      "title_ar": "إضافات موصى بها (مكتبات قوالب ومكونات جاهزة)",
+      "title_en": "Bonus Open-Source Template Libraries"
+    }
+  ],
+  "tools": [
+    {
+      "id": "claude-animation-base",
+      "order": 1,
+      "name": "ClaudeAnimationBase",
+      "layer": "layer-1-style-templates",
+      "repo": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+      "local_windows_path": "C:\\Users\\user\\video-tools\\ClaudeAnimationBase",
+      "license": "MIT",
+      "role_ar": "ستارتر أنيميشن مرسوم باليد (p5.js + p5.brush) مع خطوط نابضة و31 انفعال وريندر Puppeteer جاهز.",
+      "templates_note": "يتضمن ANIMATION_GUIDE.md و render.mjs و src/timeline.js."
+    },
+    {
+      "id": "pixelfx",
+      "order": 2,
+      "name": "pixelfx",
+      "layer": "layer-1-style-templates",
+      "repo": "https://github.com/patch-gg/pixelfx",
+      "local_windows_path": "C:\\Users\\user\\video-tools\\pixelfx",
+      "license": "MIT",
+      "role_ar": "244 مؤثر بيكسل آرت برمجي (نار، انفجارات، سحر، طقس، UI، التقاط) مع طبقة إضاءة Additive Glow.",
+      "templates_note": "يُشغَّل عبر CLI في tools\\render.mjs، ويُوضع #px-canvas بـ z-index أعلى من الكروت."
+    },
+    {
+      "id": "lemo-opuscar",
+      "order": 3,
+      "name": "Lemo-Opuscar",
+      "layer": "layer-1-style-templates",
+      "repo": "https://github.com/lemomo-ai/lemo-opuscar",
+      "local_windows_path": "C:\\Users\\user\\lemo-opuscar",
+      "license": "CC BY 4.0",
+      "role_ar": "99 ستايل سينمائي جاهز بالكود (من بينها brick-toy و data-physical وقصاصات الورق والأيزومتريك).",
+      "templates_note": "مرجع STYLES.md لإعادة استخدام الخامات والإضاءة بدون اختراع ستايل من الصفر."
+    },
+    {
+      "id": "awesome-opus5-5-videos",
+      "order": 4,
+      "name": "Awesome Opus 5.5 Videos",
+      "layer": "layer-1-style-templates",
+      "repo": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "local_windows_path": "C:\\Users\\user\\video-tools\\awesome-opus5-5-videos",
+      "license": "MIT",
+      "role_ar": "مكتبة ضخمة تضم مئات البرومبتات وحالات موشن جرافيك ومشاهد 3D وشروحات جاهزة للاقتباس.",
+      "templates_note": "prompts/motion و prompts/3d و prompts/explainer."
+    },
+    {
+      "id": "opus-video-prompts",
+      "order": 5,
+      "name": "Opus Video Prompts",
+      "layer": "layer-1-style-templates",
+      "repo": "https://github.com/joeseesun/opus-video-prompts",
+      "local_windows_path": "C:\\Users\\user\\video-tools\\opus-video-prompts",
+      "license": "MIT",
+      "role_ar": "54 حالة موثقة وبرومبتات جاهزة للنسخ لإنتاج فيديوهات كود متقنة.",
+      "templates_note": "مرجع سريع لكتابة الستوري بورد وتوجيه الكاميرا."
+    },
+    {
+      "id": "react-three-rapier",
+      "order": 6,
+      "name": "React Three Rapier",
+      "layer": "layer-2-physics-lighting",
+      "repo": "https://github.com/pmndrs/react-three-rapier",
+      "local_windows_path": "C:\\Users\\user\\video-tools\\threejs-motion-template",
+      "license": "MIT",
+      "role_ar": "فيزياء حقيقية (جاذبية، وزن، تصادم، ارتداد) لمشاهد الـ 3D باستخدام Rapier WASM.",
+      "templates_note": "يتوفر في template الجاهز مع Three.js و Postprocessing."
+    },
+    {
+      "id": "react-postprocessing",
+      "order": 7,
+      "name": "React Postprocessing",
+      "layer": "layer-2-physics-lighting",
+      "repo": "https://github.com/pmndrs/react-postprocessing",
+      "local_windows_path": "C:\\Users\\user\\video-tools\\threejs-motion-template",
+      "license": "MIT",
+      "role_ar": "إضاءة سينمائية وتوهج: استخدم Bloom + ChromaticAberration + Vignette فقط.",
+      "templates_note": "ممنوع NoiseEffect في الإصدار 6.39.6 لأنه يسبب غبشاً رمادياً."
+    },
+    {
+      "id": "threejs",
+      "order": 8,
+      "name": "Three.js",
+      "layer": "layer-3-3d-isometric",
+      "repo": "https://github.com/mrdoob/three.js",
+      "local_windows_path": "C:\\Users\\user\\video-tools\\threejs-motion-template",
+      "license": "MIT",
+      "role_ar": "محرك WebGL الأساسي لبناء المشاهد الـ 3D والعوالم الأيزومترية والحركة اللحظية.",
+      "templates_note": "الريندر عبر Puppeteer بـ --use-gl=angle --use-angle=d3d11 على RTX 3050."
+    },
+    {
+      "id": "mcp-for-blender",
+      "order": 9,
+      "name": "MCP for Blender + Blender 5.3.1",
+      "layer": "layer-3-3d-isometric",
+      "repo": "https://github.com/ahujasid/mcp-for-blender",
+      "local_windows_path": "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+      "license": "MIT",
+      "role_ar": "رندر مشاهد 3D غنية بالألوان والخامات والدوران عبر Blender Headless CLI أو MCP Addon.",
+      "templates_note": "في Blender 5.3.1 استخدم BLENDER_EEVEE مع Gradient World Shader و AgX (Emission 2.0-2.4)."
+    },
+    {
+      "id": "librosa",
+      "order": 10,
+      "name": "librosa",
+      "layer": "layer-4-audio-camera",
+      "repo": "https://github.com/librosa/librosa",
+      "local_windows_path": "Python 3.11 (librosa 0.11.0 + soundfile 0.14.0)",
+      "license": "ISC",
+      "role_ar": "تحليل الإيقاع وتوليد beats.json لمزامنة القص والزوم والمؤثرات الصوتية SFX بدقة.",
+      "templates_note": "شغّل video/scripts/analyze_beats.py."
+    },
+    {
+      "id": "video-shotcraft",
+      "order": 11,
+      "name": "Video ShotCraft",
+      "layer": "layer-4-audio-camera",
+      "repo": "https://github.com/Vincentwei1021/video-shotcraft",
+      "local_windows_path": "C:\\Users\\user\\.gemini\\config\\skills\\video-shotcraft",
+      "license": "MIT",
+      "role_ar": "124 بطاقة لقطات و150 معاينة حركة (مثل crane-rise-reveal و beat-cut-moves) لإخراج سينمائي.",
+      "templates_note": "استدعِ أسماء البطاقات مباشرة في الستوري بورد."
+    },
+    {
+      "id": "remocn",
+      "order": 12,
+      "name": "Remocn (Bonus)",
+      "layer": "bonus-templates",
+      "repo": "https://remocn.dev/docs/guides/after-effects-alternatives-for-developers",
+      "local_windows_path": "optional-install",
+      "license": "MIT",
+      "role_ar": "مكتبة تضم 935 مكوّن موشن جاهز (MIT) تُركَّب فوراً فوق Remotion بدل كتابة كل حركة من الصفر.",
+      "templates_note": "مناسبة للكروت والانتقالات والـ kinetic typography."
+    },
+    {
+      "id": "hyperframes",
+      "order": 13,
+      "name": "HyperFrames (Bonus)",
+      "layer": "bonus-templates",
+      "repo": "https://github.com/topics/motion-graphics",
+      "local_windows_path": "optional-install",
+      "license": "Apache-2.0",
+      "role_ar": "تحويل HTML/CSS/GSAP مباشرة إلى فيديو MP4 حتمي الإطارات، مصمم لسير عمل الـ AI Agents.",
+      "templates_note": "خيار مجاني بدون قيود ترخيص تجارية."
+    },
+    {
+      "id": "manim",
+      "order": 14,
+      "name": "Manim Community (Bonus)",
+      "layer": "bonus-templates",
+      "repo": "https://github.com/ManimCommunity/manim",
+      "local_windows_path": "optional-install",
+      "license": "MIT",
+      "role_ar": "أنيميشن علمي وبياني ومعادلات رياضية جاهز للدمج كمقاطع داخل حلقات الداتا والتقنية.",
+      "templates_note": "ممتاز لمشاهد المقارنات والخوارزميات."
+    }
+  ]
+}
